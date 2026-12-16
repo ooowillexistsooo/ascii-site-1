@@ -42,59 +42,64 @@ Get awesome prizes! (this isn’t ASCII because these are real prizes you can ge
 
 
 <style>
-    .how {
-        font-family: "Cascadia Mono";
-        display: flex;
-        height: 100vh;
-        width: 100vw;
-        align-items: center;
-        flex-direction: column;
+.how {
+    font-family: "Cascadia Mono", monospace;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+}
 
-    }
-    .title {
-        font-family: "Source Code Pro";
-        font-weight: 900;
-        margin-bottom: 100px;
-    }
-    .steps {
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        width: 100%;
-        box-sizing: border-box;
-        justify-content: space-around;
-        justify-items: center;
-        flex-grow: 1;
-    }
-    .step {
-    }
-    .step-content {
-        border: 5px var(--fg-color) dashed;
-        border-radius: 8px;
-        width: 375px;
-        height: 375px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 12px;
-    }
-    .step-art {
-        font-family: "Source Code Pro";
-        font-weight: 900;
-        font-size: 4;
-        flex-grow: 1;
-        display: flex;
-        align-items: center;
-    }
-    .step-title {
-        font-size: 30px;
-    }
-    .step-txt {
-        font-size: 20px;
-    }
-    .step-2 > .step-content > .step-art {
-        transform: rotate(45deg) translate(-20px, -0px); 
-        transform-origin: center;
-        font-size: 5.5px;
-    }
-    
+.title {
+    font-family: "Source Code Pro", monospace;
+    font-weight: 900;
+    margin-bottom: clamp(40px, 6.51vw, 100px);
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: space-around;
+    justify-items: center;
+    flex-grow: 1;
+}
+
+.step-content {
+    border: clamp(2px, 0.326vw, 5px) var(--fg-color) dashed;
+    border-radius: clamp(4px, 0.521vw, 8px);
+    width: clamp(180px, 24.414vw, 375px);
+    height: clamp(180px, 24.414vw, 375px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(6px, 0.781vw, 12px);
+}
+
+.step-art {
+    font-family: "Source Code Pro", monospace;
+    font-weight: 900;
+    font-size: clamp(2px, 0.26vw, 4px);
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.step-title {
+    font-size: clamp(16px, 1.953vw, 30px);
+}
+
+.step-txt {
+    font-size: clamp(12px, 1.302vw, 20px);
+}
+
+.step-2 > .step-content > .step-art {
+    transform: rotate(45deg)
+        translateX(clamp(-20px, -1.302vw, -10px));
+    transform-origin: center;
+    font-size: clamp(2.75px, 0.358vw, 5.5px);
+}
+   
 </style>

@@ -1,0 +1,60 @@
+---
+const {title, open = false } = Astro.props
+---
+<details open={open}>
+    <summary>{title}</summary>
+    <div class="content">
+        <slot />
+    </div>
+</details>
+
+
+<style>
+    
+    details {
+        width: 900px;
+        overflow: hidden;
+        interpolate-size: allow-keywords;
+    }
+    summary {
+        background-color: var(--fg-color);
+        color: var(--bg-color);
+        padding: 24px;
+        list-style: none;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 8px;        
+        text-shadow: 0 2px 0 #1e1e2e66;
+        transition: border-radius 500ms;
+
+    }
+    details::details-content {
+       background-color: var(--bg-color);
+       color: var(--fg-color);
+       margin: 0;
+       height: 0;
+       transition: border 500ms, height 500ms, content-visibility 500ms;
+       transition-behavior: allow-discrete;
+    }
+    details[open]::details-content { 
+        border: 5px solid var(--fg-color);
+        border-top: none;
+        border-radius: 0 0 8 8;
+        height: auto;
+    }
+    
+    .content {
+        padding: 18px; 
+    }
+    details[open] summary {
+        border-radius: 8 8 0 0;
+    }
+    summary::after {
+        content: "+";
+        float: right;
+    }
+
+    details[open] summary::after {
+        content: "−";
+    }
+</style>

@@ -1,0 +1,46 @@
+---
+import faq from '../assets/ascii-art/faq.txt?raw'
+import Accordion from './Accordion.astro'
+---
+
+<div class="faq">
+    <pre class="title ascii">{faq}</pre>
+    <div class="questions">
+        <Accordion title="Is it sponsored yet?" open={false}>
+            <div>No, it is a draft YSWS and hasn’t been sponsored yet. If you’re a sponsor who’s interested, DM @jolly sylveon on Slack</div>
+        </Accordion>
+        <Accordion title="Am I eligible?" open={false}>
+            <div>If you're between the ages of 13 and 18, then you're eligible!</div>
+        </Accordion>
+        <Accordion title="Who's running this?" open={false}>
+            <div>This is a YSWS by sylveon, readsack and will!</div>
+        </Accordion>
+        <Accordion title="What kind of projects are allowed?" open={false}>
+            <div>The website should only have ascii art. No images allowed!</div>
+        </Accordion>
+    </div>
+</div>
+
+
+<style>
+.faq {
+    font-family: "Cascadia Mono", monospace;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+}
+
+.title {
+    font-family: "Source Code Pro", monospace;
+    font-weight: 900;
+    margin-bottom: clamp(40px, 6.51vw, 100px);
+}
+.questions {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+</style>
