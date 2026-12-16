@@ -1,0 +1,100 @@
+---
+import laptop from '../assets/ascii-art/laptop.txt?raw'
+import how from '../assets/ascii-art/how-it-works.txt?raw'
+import rocket from '../assets/ascii-art/rocket.txt?raw'
+import prizes from '../assets/prizes.png'
+---
+<div class="how">
+
+    <pre class="title ascii">{how}</pre>
+    <div class="steps">
+        <div class="step-1 step">
+            <div class="step-title">STEP 1:</div>
+            <div class="step-content">
+                <div class="step-txt">
+                Make an awesome website with only ASCII art.
+                </div>
+                <pre class="step-art ascii">{laptop}</pre>
+            </div>
+        </div>
+        <div class="step-2 step">
+            <div class="step-title">STEP 2:</div>
+            <div class="step-content">
+                <div class="step-txt">
+                    Ship It! Make sure to have a nice README and a hosted demo!
+                </div>
+                <pre class="step-art ascii">{rocket}</pre>
+            </div>
+        </div>
+        <div class="step-3 step">
+            <div class="step-title">STEP 3:</div>
+            <div class="step-content">
+                <div class="step-txt">
+Get awesome prizes! (this isn’t ASCII because these are real prizes you can get)
+                </div>
+                <div class="step-art">
+                <img src={prizes.src} width="246" height="186" alt="assortment of prizes" >
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+    .how {
+        font-family: "Cascadia Mono";
+        display: flex;
+        height: 100vh;
+        width: 100vw;
+        align-items: center;
+        flex-direction: column;
+
+    }
+    .title {
+        font-family: "Source Code Pro";
+        font-weight: 900;
+        margin-bottom: 100px;
+    }
+    .steps {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: space-around;
+        justify-items: center;
+        flex-grow: 1;
+    }
+    .step {
+    }
+    .step-content {
+        border: 5px var(--fg-color) dashed;
+        border-radius: 8px;
+        width: 375px;
+        height: 375px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 12px;
+    }
+    .step-art {
+        font-family: "Source Code Pro";
+        font-weight: 900;
+        font-size: 4;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+    }
+    .step-title {
+        font-size: 30px;
+    }
+    .step-txt {
+        font-size: 20px;
+    }
+    .step-2 > .step-content > .step-art {
+        transform: rotate(45deg) translate(-20px, -0px); 
+        transform-origin: center;
+        font-size: 5.5px;
+    }
+    
+</style>
