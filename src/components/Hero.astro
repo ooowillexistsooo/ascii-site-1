@@ -1,0 +1,132 @@
+
+<div class="hero">
+    <div class="txt">
+        <pre class="title ascii">{String.raw`
++---------------------------+
+|  HACK CLUB          _  _  |
+|   ____  ____  ____ (_)(_) |
+|  / _  )/ ,__)/  __)| || | |
+| ( (_| |\__, \( (__ | || | |
+|  \__,_)(____/\____)(_)(_) |
++---------------------------+`}</pre>
+        <div class="subtitle">
+build websites with only ascii art and get cool prizes!
+        </div>
+        <div class="btn-group">
+            <a class="submit-btn btn">Submit Your Project</a>
+            <a class="faq-btn btn">FAQ?</a>
+        </div>
+    </div>
+    <div class="img-side"><pre class="img ascii">{String.raw`
+ /\_/\
+(  o.o)
+ >   <`
+        }</pre>
+        </div>
+
+</div>
+
+
+<style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+    :root {
+        --bg-color: #1E1E2E;
+        --fg-color: #B4BEFE;
+        --sec-fg-color: #89B4FA; 
+    } 
+    body {
+        background-color: var(--bg-color);
+        color: var(--fg-color)
+    }
+    .ascii {
+        font-family: "Source Code Pro";
+        whitespace: pre
+    }
+</style>
+
+<style>
+.hero {
+    font-family: "Cascadia Mono", monospace;
+    display: flex;
+}
+
+.txt {
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: center;
+    width: 50vw;
+    min-height: 100vh;
+    padding: 0 clamp(24px, 6.5vw, 100px);
+}
+
+.img-side {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.img {
+    line-height: 1.1;
+    font-size: clamp(40px, 6.5vw, 100px);
+    letter-spacing: -0.1em;
+    font-weight: 700;
+    border: clamp(2px, 0.325vw, 5px) dashed var(--fg-color);
+    padding: clamp(20px, 3.25vw, 50px);
+    border-radius: clamp(12px, 1.95vw, 30px);
+}
+
+.title {
+    line-height: 1.2;
+    font-size: clamp(20px, 2.08vw, 32px);
+    margin: 0;
+    font-weight: 900;
+}
+
+.subtitle {
+    font-size: clamp(16px, 1.82vw, 28px);
+    font-weight: 600;
+}
+
+.btn {
+    font-size: clamp(14px, 1.3vw, 20px);
+    font-weight: bold;
+    color: var(--bg-color);
+    background-color: var(--fg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    font-family: inherit;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 100ms ease;
+    text-decoration: none;
+}
+
+.submit-btn {
+    flex: 7;
+    min-height: clamp(36px, 3.25vw, 50px);
+    text-shadow: 0 2px 0 #1e1e2e66;
+}
+
+.faq-btn {
+    flex: 3;
+    min-height: clamp(36px, 3.25vw, 50px);
+    text-shadow: 0 2px 0 #1e1e2e66;
+    background-color: #89B4FA;
+}
+
+.btn:hover {
+    transform: translate(-2px, -4px); 
+}
+.btn-group {
+    display: flex;
+    gap: clamp(9px, 2vw, 18px);
+    margin-top: clamp(18px, 5vw, 36px);
+    width: 100%;
+    max-width: 510px;
+}
+  
+</style>
