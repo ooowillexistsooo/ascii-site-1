@@ -3,7 +3,7 @@ import faq from '../assets/ascii-art/faq.txt?raw'
 import Accordion from './Accordion.astro'
 ---
 
-<div class="faq">
+<div class="faq" id="faq">
     <pre class="title ascii">{faq}</pre>
     <div class="questions">
         <Accordion title="Is it sponsored yet?" open={false}>
