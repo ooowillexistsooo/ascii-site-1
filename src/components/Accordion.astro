@@ -26,7 +26,7 @@ const {title, open = false } = Astro.props
         border-radius: 8px;        
         text-shadow: 0 2px 0 #1e1e2e66;
         transition: border-radius 500ms;
-
+        cursor: pointer;
     }
     details::details-content {
        background-color: var(--bg-color);
@@ -37,7 +37,7 @@ const {title, open = false } = Astro.props
        transition-behavior: allow-discrete;
     }
     details[open]::details-content { 
-        border: 5px solid var(--fg-color);
+        border: 5px dashed var(--fg-color);
         border-top: none;
         border-radius: 0 0 8 8;
         height: auto;

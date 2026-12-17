@@ -8,10 +8,17 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "preview": "npm run build && wrangler dev",
+    "astro": "astro",
+    "generate-types": "cf workers types",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "astro": "^7.5.2"
+    "@astrojs/cloudflare": "^15.0.0",
+    "astro": "^7.5.2",
+    "cf": "^1.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.175.0"
   }
 }
